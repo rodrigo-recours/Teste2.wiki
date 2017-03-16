@@ -1,4 +1,4 @@
-Welcome to the Teste2 wiki!  
+# Welcome to the Teste2 wiki!  
 Oi  
 Beleza  
 
