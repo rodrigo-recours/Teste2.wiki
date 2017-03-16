@@ -1,3 +1,3 @@
 Welcome to the Teste2 wiki!  
-Oi
+Oi  
 Beleza
